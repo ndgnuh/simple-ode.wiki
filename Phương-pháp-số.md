@@ -1,0 +1,1 @@
+## Cách giải bằng phương pháp số (Euler, hình thang, RK, Adams,...)
