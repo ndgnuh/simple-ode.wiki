@@ -40,3 +40,48 @@ stepnum = 12
 Ok thế là xong khai báo nhé. Giờ sang phần chạy.
 
 ### Chạy chương trình.
+
+#### Đối với phương pháp 1 bước.
+
+Các phương pháp 1 bước có 2 loại là ẩn và hiện, cả 2 loại đều dược cài đặt trong `ode/schemes.py`, import là dùng được
+```python
+from ode import schemes
+```
+
+Cú pháp sử dụng
+```python
+# phương pháp hiện
+[x, y] = schemes.explicit(f, x0, y0, x, stepnum, <phương pháp hiện muốn dùng>)
+# phương pháp ẩn
+[x, y] = schemes.implicit(f, x0, y0, x, stepnum, <phương pháp ẩn>, <phương pháp dự đoán>, <số lần hiệu chỉnh>)
+# mặc định là 50 lần hiệu chỉnh và dùng RK4 hiện để dự đoán.
+```
+
+Mấy cái phương pháp là gì? Nó chính là các cái hàm ở trong mỗi file thuộc thư mục `ode` ấy. Ví dụ RK4 hiện nằm trong file `ode/rk.py`. Muốn dùng đương nhiên phải import.
+
+```python
+from ode import rk, schemes
+# khai báo đầu vào 
+# dùng pp hiện (RK4)
+[x,y] = schemes.explicit(f, x0, y0, x, stepnum, rk.erk4)
+# dùng pp ẩn (RK3 ân/Simpson), ở đây 2 cái tham số cuối có mặc định nên không cần phải đưa vào cũng được.
+[x,y] = schemes.implicit(f, x0, y0, x, stepnum, rk.irk3)
+```
+
+#### Các phương pháp 1 bước và nơi tìm ra chúng
+Hiện tại thì có 
+
+| Tên file       	| Tên khai báo 	| Tên phương pháp           	|
+| ---	| ---	| ---	|
+| euler.py       	| ex_euler     	| Euler hiện, AB1, RK1 hiện 	|
+| euler.py       	| im_euler     	| Euler ẩn, AM1, RK1 ẩn     	|
+| trapezoidal.py 	| trapezoidal  	| Hình thang, AM2, RK2 ẩn   	|
+| rk.py          	| erk3         	| RK hiện 3                 	|
+| rk.py          	| erk4         	| RK hịện 4                 	|
+| rk.py          	| irk3         	| RK ẩn 3                   	|
+
+Có thể sẽ update sau. 
+
+**Note**: Khi chạy pp ẩn thì nên dùng pp hiện có tốc độ hội tụ tương ứng.
+#### Phương pháp đa bước
+Trời đ* chưa xong :sob: 
