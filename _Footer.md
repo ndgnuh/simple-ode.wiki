@@ -1,4 +1,5 @@
 Liên kết nhanh đến các bài hướng dẫn:
+- [Trang chính](https://github.com/ndgnuh99/simple-ode/wiki)
 - [Nhập dữ liệu](https://github.com/ndgnuh99/simple-ode/wiki/Nh%E1%BA%ADp-d%E1%BB%AF-li%E1%BB%87u)
 - [Giải bằng phương pháp giải tích (Picard, lũy thừa)](https://github.com/ndgnuh99/simple-ode/wiki/Nh%E1%BA%ADp-d%E1%BB%AF-li%E1%BB%87u)
 - [Giải bằng phương pháp số (Euler, RK, Adams, ...)](https://github.com/ndgnuh99/simple-ode/wiki/Ph%C6%B0%C6%A1ng-ph%C3%A1p-s%E1%BB%91)
