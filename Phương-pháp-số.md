@@ -84,4 +84,20 @@ Có thể sẽ update sau.
 
 **Note**: Khi chạy pp ẩn thì nên dùng pp hiện có tốc độ hội tụ tương ứng.
 #### Phương pháp đa bước
-Trời đ* chưa xong :sob: 
+
+Dùng phương pháp đa bước, trước hết vẫn phải import
+```python
+from ode import adams
+```
+
+Sau đó nếu muốn dùng cái nào thì gọi ra thôi :)
+```python
+# khai báo hàm f, x0, y0, x, stepnum, s
+# s ở đây là cấp của AM/AB, dùng ab4 thì nhập s = 4
+[x, y] = adams.moulton(f, x0, y0, x, stepnum, s)
+[x, y] = adams.bashforth(f, x0, y0, x, stepnum, s)
+# in ra kết quả với 
+rprint.result(x,y,12)
+```
+
+**Hiện tại chưa giải được hệ** (bug để fix)
