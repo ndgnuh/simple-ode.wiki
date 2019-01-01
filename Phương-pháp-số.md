@@ -100,4 +100,11 @@ Sau đó nếu muốn dùng cái nào thì gọi ra thôi :)
 rprint.result(x,y,12)
 ```
 
+#### in ra công thức của phương pháp đa bước
+Import các thứ, rồi gọi hàm.
+```python
+adams.get_formula(s, type)
+```
+`s` ở đây là số bậc của Adams, ví dụ s = 4 thi nó sẽ tạo AB4, AM4. `type` là loại công thức cần lấy, dùng `type='am'` để lấy công thức AM, `'ab'` để lấy công thức AB.
+
 **Hiện tại chưa giải được hệ** (bug để fix)
