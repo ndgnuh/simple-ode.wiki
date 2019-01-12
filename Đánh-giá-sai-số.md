@@ -1,6 +1,4 @@
-### Cách đánh giá sai số
-
-#### import các module cần thiết
+### import các module cần thiết
 Trong file `main.py`, import hàm đánh giá sai số
 ```python
 from misc.error import error_eval 
