@@ -38,7 +38,8 @@ for n in [1,2,4,8,16]:
   xs.append(xk); ys.append(yk)
 
 """ 
-Cho mấy con hàng lười nghĩ: xs = [xk1, xk2, xk3, xk4], ys tương tự -_- 
+Cho mấy con hàng lười nghĩ: xs = [xk1, xk2, xk3, ...], 
+với xk1, xk2, ... là kết quả mỗi lần chạy với số bước nhảy khác nhau, còn ys tương tự -_- 
 Dăm 3 cái lặp for với lệnh append, ko học python thì nó cũng khác gì mã giả đâu chứ -_-
 """
 [x_e, err] = error_eval(xs, ys)
