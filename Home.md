@@ -8,8 +8,8 @@
 ## Cách sử dụng cơ bản
 Cài đặt:
 1. Cài đặt 3 cái yêu câù ở trên, hướng dẫn thì có ở [đây](https://drive.google.com/drive/folders/1ILWp06P31Y080r89bjJgHtHp60oGN50N) rồi.
-2. ***Tải nguyên cả cái repo code*** về, đừng có thanh niên nào ***copy lẻ 1 - 2 file trong này (:hankey:)*** rồi chạy nhé. Tải kiểu gì xem ảnh ở duới
-![(hướng dẫn tải)](https://i.imgur.com/iCZDeVc.png)
+2. ***Tải nguyên cả cái repo code*** về, link tải ở [đây](https://github.com/ndgnuh99/simple-ode) , đừng có thanh niên nào ***copy lẻ 1 - 2 file trong này (:hankey:)*** rồi chạy nhé. Tải kiểu gì xem ảnh ở duới
+![Hướng dẫn tải](https://i.imgur.com/LgWIi2q.png)
 
 Cách chạy: 
 - chỉnh sửa đầu vào và chạy file `main.py` thôi, ***đừng có sửa vào những thứ khác :)***
