@@ -1,7 +1,7 @@
 Liên kết nhanh đến các bài hướng dẫn:
 - [**Trang chính**](https://github.com/ndgnuh99/simple-ode/wiki)
 - [**Nhập dữ liệu**](https://github.com/ndgnuh99/simple-ode/wiki/Nh%E1%BA%ADp-d%E1%BB%AF-li%E1%BB%87u)
-- [**Giải bằng phương pháp giải tích (Picard, lũy thừa)**](https://github.com/ndgnuh99/simple-ode/wiki/Nh%E1%BA%ADp-d%E1%BB%AF-li%E1%BB%87u)
+- [**Giải bằng phương pháp giải tích (Picard, lũy thừa)**](https://github.com/ndgnuh99/simple-ode/wiki/Ph%C6%B0%C6%A1ng-ph%C3%A1p-gi%E1%BA%A3i-t%C3%ADch)
 - [**Giải bằng phương pháp số (Euler, RK, Adams, ...)**](https://github.com/ndgnuh99/simple-ode/wiki/Ph%C6%B0%C6%A1ng-ph%C3%A1p-s%E1%BB%91)
 - [**Cách in kết quả ra màn hình**](https://github.com/ndgnuh99/simple-ode/wiki/In-k%E1%BA%BFt-qu%E1%BA%A3-ra-m%C3%A0n-h%C3%ACnh)
 - [**Cách đánh giá sai số**](https://github.com/ndgnuh99/simple-ode/wiki/%C4%90%C3%A1nh-gi%C3%A1-sai-s%E1%BB%91)
