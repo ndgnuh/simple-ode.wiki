@@ -1,3 +1,5 @@
+Sai số này dành cho phương pháp số giải bài toán Cauchy thôi nhé, chạy với phương pháp giải tích lỗi lòi tù và ra đừng kêu -_-
+
 ### import các module cần thiết
 Trong file `main.py`, import hàm đánh giá sai số
 ```python
