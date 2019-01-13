@@ -1,7 +1,7 @@
 ## Cách giải bằng phương pháp số (Euler, hình thang, RK, Adams,...)
 
 ### Lưu ý:
-Có 2 loại phương pháp ẩn, 1 là dự báo hiệu chỉnh, 1 là dùng Newton Raphson (tiếp tuyến). Bài toán mà yêu cầu hệ thì Newton Raphson giãy chết. Còn nếu bài toán có stiff thì dự báo hiệu chỉnh giãy chết.
+Có 2 loại phương pháp ẩn, 1 là dự báo hiệu chỉnh, 1 là dùng Newton Raphson (tiếp tuyến). Bài toán mà yêu cầu hệ thì Newton Raphson giãy chết (không có ai làm Newton hệ, mà bm thì hết thời gian rồi :smiley: ). Còn nếu bài toán có stiff thì dự báo hiệu chỉnh giãy chết.
 
 ### Khai báo đầu vào
 Khai báo đầu vào bằng `numpy` nhé, cú pháp khai báo kiểu gì xem lại bài trước. Bài này chỉ nói về cách khai báo cho bài toán bậc cao và cách goi hàm, in kết quả thôi. 
@@ -92,7 +92,10 @@ Cú pháp như này:
 ```python 
 [x1, y1] = schemes.implicit_newton(f, x0, y0, x, stepnum, <phương pháp dùng cho newton>)
 ```
-Danh sách phương pháp (đừng có dùng lẫn với cái trên)
+
+Các phương pháp đơn bước ẩn với newton và nơi tìm ra chúng
+
+
 | Tên file       	| Tên khai báo 	| Tên phương pháp           	|
 | ---	| ---	| ---	|
 | euler.py       	| im_euler_sub  | Euler ẩn, AM1, RK1 ẩn     	|
