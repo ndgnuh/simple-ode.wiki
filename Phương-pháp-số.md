@@ -1,5 +1,8 @@
 ## Cách giải bằng phương pháp số (Euler, hình thang, RK, Adams,...)
 
+### Lưu ý:
+Có 2 loại phương pháp ẩn, 1 là dự báo hiệu chỉnh, 1 là dùng Newton Raphson (tiếp tuyến). Bài toán mà yêu cầu hệ thì Newton Raphson giãy chết. Còn nếu bài toán có stiff thì dự báo hiệu chỉnh giãy chết.
+
 ### Khai báo đầu vào
 Khai báo đầu vào bằng `numpy` nhé, cú pháp khai báo kiểu gì xem lại bài trước. Bài này chỉ nói về cách khai báo cho bài toán bậc cao và cách goi hàm, in kết quả thôi. 
 
@@ -52,7 +55,7 @@ Cú pháp sử dụng
 ```python
 # phương pháp hiện
 [x, y] = schemes.explicit(f, x0, y0, x, stepnum, <phương pháp hiện muốn dùng>)
-# phương pháp ẩn
+# phương pháp ẩn (dự đoán hiệu chỉnh)
 [x, y] = schemes.implicit(f, x0, y0, x, stepnum, <phương pháp ẩn>, <phương pháp dự đoán>, <số lần hiệu chỉnh>)
 # mặc định là 50 lần hiệu chỉnh và dùng RK4 hiện để dự đoán.
 ```
@@ -82,7 +85,20 @@ Hiện tại thì có
 
 Có thể sẽ update sau. 
 
-**Note**: Khi chạy pp ẩn thì nên dùng pp hiện có tốc độ hội tụ tương ứng.
+**Note**: Khi chạy pp ẩn với dự báo hiệu chỉnh thì nên dùng pp hiện có tốc độ hội tụ tương ứng.
+
+### Phương pháp đơn bước ẩn với Newton
+Cú pháp như này:
+```python 
+[x1, y1] = schemes.implicit_newton(f, x0, y0, x, stepnum, <phương pháp dùng cho newton>)
+```
+Danh sách phương pháp (đừng có dùng lẫn với cái trên)
+| Tên file       	| Tên khai báo 	| Tên phương pháp           	|
+| ---	| ---	| ---	|
+| euler.py       	| im_euler_sub  | Euler ẩn, AM1, RK1 ẩn     	|
+| trapezoidal.py 	| trapezoidal_sub | Hình thang, AM2, RK2 ẩn   	|
+| rk.py          	| irk3_sub         	| RK ẩn 3               |
+
 #### Phương pháp đa bước
 
 Dùng phương pháp đa bước, trước hết vẫn phải import
@@ -100,11 +116,14 @@ Sau đó nếu muốn dùng cái nào thì gọi ra thôi :)
 rprint.result(x,y,12)
 ```
 
+Nếu muốn dùng Adams moulton với bài toán stiff thì dùng Newton:
+```python 
+[x, y] = adams.moulton_newton(f, x0, y0, x, stepnum, s)
+```
+
 #### in ra công thức của phương pháp đa bước
 Import các thứ, rồi gọi hàm.
 ```python
 adams.get_formula(s, type)
 ```
-`s` ở đây là số bậc của Adams, ví dụ s = 4 thi nó sẽ tạo AB4, AM4. `type` là loại công thức cần lấy, dùng `type='am'` để lấy công thức AM, `'ab'` để lấy công thức AB.
-
-**Hiện tại chưa giải được hệ** (bug để fix)
+`s` ở đây là số bậc của Adams, ví dụ s = 4 thi nó sẽ tạo AB4, AM4. `type` là loại công thức cần lấy, dùng `type='am'` để lấy công thức AM, `'ab'` để lấy công thức AB. Trong khi lấy công thức chương trình sẽ in ra một đoạn latex, copy đoạn đấy, mở file `adams.html` bằng trình duyệt, copy công thức latex đó vào để được công thức toán đẹp lung linh :v 
