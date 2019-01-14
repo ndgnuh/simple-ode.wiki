@@ -6,6 +6,7 @@
 - sympy 
 - scipy
 - matplotlib (Để vẽ đồ thị)
+
 Cài bằng cách chạy cái này trong cmd:
 ```
 pip install --user tên-thư-viện
