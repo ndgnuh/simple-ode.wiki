@@ -4,7 +4,12 @@
 - Python 3.x
 - numpy
 - sympy 
-
+- scipy
+- matplotlib (Để vẽ đồ thị)
+Cài bằng cách chạy cái này trong cmd:
+```
+pip install --user tên-thư-viện
+```
 ## Cách sử dụng cơ bản
 Cài đặt:
 1. Cài đặt 3 cái yêu câù ở trên, hướng dẫn thì có ở [đây](https://drive.google.com/drive/folders/1ILWp06P31Y080r89bjJgHtHp60oGN50N) rồi.
